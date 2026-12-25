@@ -3,3 +3,6 @@ specs/
 
 node_modules/
 
+
+# Architecture docs are private too (junction into specs/docs)
+docs/

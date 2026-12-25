@@ -1,4 +1,4 @@
-# For You My User
+﻿# For You My User
 
 Static portfolio site for the **For You My User** developer account. Plain HTML and CSS, no framework, no build step, no JavaScript.
 Live at https://mariomadeiraa.github.io/foryoumyuser/
@@ -6,7 +6,6 @@ Live at https://mariomadeiraa.github.io/foryoumyuser/
 ## Layout
 - `site/` is the published folder (GitHub Pages serves this).
 - `tests/` holds the checks run by `npm test`.
-- `docs/adr/` records architecture decisions.
 
 ## Run the tests
 ```
