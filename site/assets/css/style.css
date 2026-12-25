@@ -1,0 +1,73 @@
+/* ==========================================================================
+   Design tokens (owned by the designer; see specs/001-portfolio-site/design.md).
+   The developer writes the component styles below this block, using only these tokens.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Fredoka";
+  src: url("../fonts/fredoka-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Colour */
+  --color-ink: #17141C;          /* text, dark surfaces, primary button */
+  --color-ink-hover: #2D2735;    /* primary button hover */
+  --color-lavender: #C4B1F7;     /* brand fill; text colour only on ink */
+  --color-lavender-hover: #D6C9FA;
+  --color-lavender-pale: #F5F1FE;/* hero and tinted surfaces */
+  --color-lavender-soft: #EDE6FD;/* "Coming soon" pill */
+  --color-purple: #5B3FC4;       /* links and accent text on light (7.1:1 on white, 6.4:1 on lavender-pale) */
+  --color-purple-hover: #3F2A8F;
+  --color-text: #17141C;         /* body text (18.2:1 on white) */
+  --color-text-muted: #4A4458;   /* secondary text (9.3:1 on white, 8.4:1 on lavender-pale) */
+  --color-text-on-ink: #F5F1FE;  /* text on ink (16.4:1) */
+  --color-text-on-ink-muted: #C9C2D6; /* secondary text on ink (10.6:1) */
+  --color-border: #E6DFFA;       /* card borders (decorative only) */
+  --color-surface: #FFFFFF;
+  --color-focus: #5B3FC4;        /* focus ring on light surfaces */
+  --color-focus-on-ink: #C4B1F7; /* focus ring on ink surfaces */
+
+  /* Type */
+  --font-display: "Fredoka", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text-h1: clamp(2.5rem, 1.6rem + 4vw, 3.5rem); /* 40px at 360, 56px at 1280 */
+  --text-h2: clamp(1.75rem, 1.5rem + 1.1vw, 2.25rem); /* 28 to 36px */
+  --text-h3: 1.5rem;     /* 24px */
+  --text-lead: clamp(1.125rem, 1rem + 0.6vw, 1.375rem); /* 18 to 22px */
+  --text-body: 1.0625rem;/* 17px */
+  --text-small: 0.875rem;/* 14px */
+  --leading-tight: 1.1;
+  --leading-body: 1.6;
+
+  /* Spacing (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius-md: 16px;  /* app icons, buttons */
+  --radius-lg: 24px;  /* cards */
+  --radius-xl: 32px;  /* hero and support panels */
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container: 1120px;
+  --gutter: clamp(16px, 4vw, 32px);
+
+  /* Motion: colour changes only; none under prefers-reduced-motion */
+  --transition: 150ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --transition: 0ms; }
+}
