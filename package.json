@@ -1,0 +1,15 @@
+{
+  "name": "foryoumyuser",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static portfolio site for For You My User",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "html-validate": "^8.0.0",
+    "node-html-parser": "^6.1.0"
+  }
+}
