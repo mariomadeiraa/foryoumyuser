@@ -1,0 +1,5 @@
+﻿# Specs are private: kept locally and backed up to a private repo
+specs/
+
+node_modules/
+
